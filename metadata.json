@@ -1,0 +1,6 @@
+{
+  "name": "پایش برق",
+  "description": "اپلیکیشن آفلاین مدیریت دستگاه‌های سیم‌کارتی وضعیت برق، ارسال فرمان پیامکی و ثبت و تشخیص خودکار وصل یا قطع بودن برق",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

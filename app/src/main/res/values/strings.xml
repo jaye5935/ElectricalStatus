@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">پایش برق</string>
+    <string name="tab_devices">دستگاه‌ها</string>
+    <string name="tab_batch">ارسال گروهی</string>
+    <string name="tab_history">پاسخ‌ها</string>
+
+    <string name="status_on">برق وصل</string>
+    <string name="status_off">برق قطع</string>
+    <string name="status_unknown">نامشخص</string>
+    <string name="status_waiting">در انتظار پاسخ</string>
+
+    <string name="action_add_device">افزودن دستگاه</string>
+    <string name="action_add_reply">ثبت پاسخ دستگاه</string>
+    <string name="action_check_status">استعلام وضعیت</string>
+    <string name="action_send_sms">ارسال پیامک</string>
+    <string name="action_dial">تماس</string>
+    <string name="action_paste">جایگذاری</string>
+    <string name="action_save">ذخیره</string>
+    <string name="action_cancel">انصراف</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_edit">ویرایش</string>
+    <string name="action_copy">کپی</string>
+    <string name="action_send_next">ارسال به بعدی</string>
+    <string name="action_reset_queue">شروع مجدد صف</string>
+    <string name="action_select_all">انتخاب همه</string>
+    <string name="action_clear_selection">لغو انتخاب</string>
+
+    <string name="empty_devices_title">هنوز دستگاهی ثبت نشده است</string>
+    <string name="empty_devices_subtitle">شماره سیم‌کارت دستگاه‌های کنترل برق خود را اضافه کنید تا وضعیت وصل یا قطع بودن برق آن‌ها را به‌صورت آفلاین مدیریت کنید.</string>
+    <string name="empty_devices_cta">افزودن اولین دستگاه</string>
+
+    <string name="empty_history_title">هنوز گزارشی ثبت نشده است</string>
+    <string name="empty_history_subtitle">پس از ارسال استعلام یا دریافت پیامک از دستگاه، متن پاسخ را اینجا ثبت کنید تا وضعیت برق به‌صورت خودکار تشخیص داده شود.</string>
+
+    <string name="offline_notice_title">عملکرد کاملاً آفلاین و امن</string>
+    <string name="offline_notice_body">این برنامه بدون نیاز به اینترنت و بدون دسترسی حساس به پیامک‌ها کار می‌کند؛ ارسال فرمان از طریق برنامه پیامک پیش‌فرض گوشی انجام می‌شود و پاسخ دستگاه را با یک کلیک جایگذاری و تحلیل کنید.</string>
+
+    <string name="cd_settings">تنظیمات</string>
+    <string name="cd_back">بازگشت</string>
+    <string name="cd_device_icon">آیکون دستگاه</string>
+    <string name="cd_hero_banner">بنر وضعیت شبکه برق</string>
+    <string name="cd_empty_illustration">تصویر دستگاه کنترل برق سیم‌کارتی</string>
+    <string name="cd_search">جستجو</string>
+    <string name="cd_clear_search">پاک کردن جستجو</string>
+    <string name="cd_paste_clipboard">جایگذاری متن از حافظه</string>
+    <string name="cd_more_options">گزینه‌های بیشتر</string>
+</resources>
