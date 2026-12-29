@@ -21,7 +21,6 @@ import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asSharedFlow
-import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
@@ -320,8 +319,8 @@ class PowerViewModel(application: Application) : AndroidViewModel(application) {
       dismissAddReply()
       val msg =
         when (result.status) {
-          PowerStatus.ON -> "وضعیت «${device.name}» به‌روزرسانی شد: برق وصل ✅"
-          PowerStatus.OFF -> "وضعیت «${device.name}» به‌روزرسانی شد: برق قطع ⚠️"
+          PowerStatus.ON -> "وضعیت «${device.name}» به‌روزرسانی شد: برق وصل"
+          PowerStatus.OFF -> "وضعیت «${device.name}» به‌روزرسانی شد: برق قطع"
           PowerStatus.UNKNOWN -> "پاسخ «${device.name}» ثبت شد (وضعیت نامشخص)"
         }
       emitMessage(msg)
@@ -335,7 +334,7 @@ class PowerViewModel(application: Application) : AndroidViewModel(application) {
     }
   }
 
-  // SMS & Call Intents (zero-permission compliant)
+  // Zero-permission SMS & Call Intents (Personal Library & Creator Program compliant)
   fun sendCommandToDevice(device: DeviceEntity, commandOverride: String? = null) {
     val command = (commandOverride ?: device.statusCommand).trim().ifEmpty { repository.settings.value.defaultCommand }
     val launched = SmsIntentHelper.openSmsApp(getApplication(), listOf(device.phoneNumber), command)
@@ -439,10 +438,6 @@ class PowerViewModel(application: Application) : AndroidViewModel(application) {
     }
     dismissSettings()
     emitMessage("تنظیمات ذخیره شد")
-  }
-
-  fun setThemeMode(mode: ThemeMode) {
-    repository.updateSettings(repository.settings.value.copy(themeMode = mode))
   }
 
   fun notifyMessage(text: String) {

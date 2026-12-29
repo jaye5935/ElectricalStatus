@@ -249,7 +249,6 @@ private fun DeviceStatusCard(
       ),
   ) {
     Column(modifier = Modifier.fillMaxWidth()) {
-      // Subtle top status accent strip for OFF/ON clarity
       Box(
         modifier =
           Modifier

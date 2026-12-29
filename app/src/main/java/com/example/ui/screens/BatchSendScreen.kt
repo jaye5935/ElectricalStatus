@@ -182,7 +182,7 @@ fun BatchSendScreen(
                     modifier = Modifier.size(18.dp),
                   )
                   Text(
-                    text = "برای حفظ امنیت، برنامه پیامک پیش‌فرض گوشی با متن و شماره‌ها باز می‌شود تا خودتان دکمه ارسال را بزنید.",
+                    text = "برای حفظ سازگاری با گوگل پلی، برنامه پیامک پیش‌فرض گوشی با متن و شماره‌ها باز می‌شود تا خودتان ارسال را تأیید کنید.",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                   )
